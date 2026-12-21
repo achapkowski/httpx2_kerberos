@@ -4,7 +4,7 @@ anyio==4.16.0 ; sys_platform != 'emscripten'
     # via httpx2
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
-cryptography==50.0.2
+cryptography==51.0.1
     # via
     #   httpx2-kerberos (pyproject.toml)
     #   pyspnego
@@ -26,7 +26,7 @@ httpx2==2.16.0 ; python_full_version >= '3.11'
     # via httpx2-kerberos (pyproject.toml)
 httpx2-jsfetch==1.0 ; python_full_version >= '3.12' and sys_platform == 'emscripten'
     # via httpx2
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   httpx2
@@ -34,7 +34,7 @@ krb5==0.10.0 ; sys_platform != 'win32'
     # via pyspnego
 pycparser==3.11 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'
     # via cffi
-pyspnego==0.12.4
+pyspnego==0.13.0
     # via httpx2-kerberos (pyproject.toml)
 sspilib==0.6.0 ; sys_platform == 'win32'
     # via pyspnego
