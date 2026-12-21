@@ -26,7 +26,7 @@ httpx2==2.16.0 ; python_full_version >= '3.11'
     # via httpx2-kerberos (pyproject.toml)
 httpx2-jsfetch==1.0 ; python_full_version >= '3.12' and sys_platform == 'emscripten'
     # via httpx2
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx2
