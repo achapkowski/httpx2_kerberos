@@ -25,7 +25,7 @@ classifiers = [
     "Programming Language :: Python :: 3.15"
 ]
 dependencies = [
-    "cryptography>=50.0.1",
+    "cryptography>=51.0.1",
     "httpx2>=2.14.0,<2.15.0; python_version < '3.11'",
     "httpx2>=2.15.0,<3.0.0; python_version >= '3.11'",
     "pyspnego>=0.12.1; sys_platform == 'win32'",
